@@ -308,13 +308,12 @@ export default function AdminPage() {
           </div>
           <h1>Admin Access</h1>
           <p className="pin-subtitle">
-            Enter the staff PIN to manage menu availability.
+            Enter the staff password to manage menu availability.
           </p>
           <form onSubmit={handlePinSubmit} className="pin-form">
             <input
               type="password"
-              inputMode="numeric"
-              placeholder="Enter PIN (default: 1234)"
+              placeholder="Enter admin password"
               value={pinInput}
               onChange={(e) => setPinInput(e.target.value)}
               className="admin-input"
